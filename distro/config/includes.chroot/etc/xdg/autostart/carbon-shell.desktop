@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=CARBON Start
+Comment=Open the CARBON desktop launcher
+Exec=/usr/bin/python3 /usr/share/carbon-shell/launcher.py
+OnlyShowIn=XFCE;
+X-GNOME-Autostart-enabled=true

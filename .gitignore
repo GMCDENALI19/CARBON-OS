@@ -1,0 +1,10 @@
+/build/
+/distro/.build/
+/distro/cache/
+/distro/chroot/
+/distro/config/auto/
+/distro/config/binary
+/distro/config/bootstrap
+/distro/config/chroot
+/distro/config/common
+/distro/config/source

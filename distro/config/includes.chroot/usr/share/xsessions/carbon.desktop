@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=CARBON OS
+Comment=XFCE desktop with the CARBON tile launcher
+Exec=startxfce4
+TryExec=startxfce4
+Type=Application
+DesktopNames=XFCE;
