@@ -71,11 +71,10 @@ desktop-iso: desktop-config
 	mkdir -p $(LIVE_BUILD_DIR) $(BUILD_DIR)
 	mkdir -p $(LIVE_BUILD_DIR)/config
 	cp -a distro/config/. $(LIVE_BUILD_DIR)/config/
-	sudo -n DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends isolinux syslinux syslinux-common mtools
 	cd $(LIVE_BUILD_DIR) && sudo -n lb clean --chroot
 	cd $(LIVE_BUILD_DIR) && sudo -n lb clean --stage
 	sudo -n rm -rf $(LIVE_BUILD_DIR)/cache/chroot $(LIVE_BUILD_DIR)/.build/chroot_cache.restore $(LIVE_BUILD_DIR)/.build/chroot_cache.save
-	cd $(LIVE_BUILD_DIR) && sudo -n lb build
+	cd $(LIVE_BUILD_DIR) && sudo -n lb build > build.log 2>&1 || { tail -n 80 $(LIVE_BUILD_DIR)/build.log; exit 1; }
 	cp $(LIVE_BUILD_DIR)/live-image-amd64.hybrid.iso $(BUILD_DIR)/carbon-os-desktop.iso
 
 desktop-clean:

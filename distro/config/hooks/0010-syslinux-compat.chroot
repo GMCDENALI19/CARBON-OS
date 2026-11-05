@@ -2,5 +2,5 @@
 set -eu
 
 mkdir -p /usr/lib/syslinux
-ln -sfn modules/bios/isolinux.bin /usr/lib/syslinux/isolinux.bin
+ln -sfn /usr/lib/ISOLINUX/isolinux.bin /usr/lib/syslinux/isolinux.bin
 ln -sfn modules/bios/vesamenu.c32 /usr/lib/syslinux/vesamenu.c32

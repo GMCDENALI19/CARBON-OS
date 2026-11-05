@@ -19,6 +19,7 @@ packagekit
 packagekit-tools
 calamares
 calamares-settings-debian
+isolinux
 syslinux
 syslinux-common
 librsvg2-bin
