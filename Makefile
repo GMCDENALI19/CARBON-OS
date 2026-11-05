@@ -71,6 +71,7 @@ desktop-iso: desktop-config
 	mkdir -p $(LIVE_BUILD_DIR) $(BUILD_DIR)
 	mkdir -p $(LIVE_BUILD_DIR)/config
 	cp -a distro/config/. $(LIVE_BUILD_DIR)/config/
+	sudo -n DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends isolinux syslinux syslinux-common mtools
 	cd $(LIVE_BUILD_DIR) && sudo -n lb clean --chroot
 	cd $(LIVE_BUILD_DIR) && sudo -n lb clean --stage
 	sudo -n rm -rf $(LIVE_BUILD_DIR)/cache/chroot $(LIVE_BUILD_DIR)/.build/chroot_cache.restore $(LIVE_BUILD_DIR)/.build/chroot_cache.save

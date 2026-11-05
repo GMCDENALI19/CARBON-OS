@@ -19,6 +19,10 @@ packagekit
 packagekit-tools
 calamares
 calamares-settings-debian
+syslinux
+syslinux-common
+librsvg2-bin
+mtools
 apt
 sudo
 python3
